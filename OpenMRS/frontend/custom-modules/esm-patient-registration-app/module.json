@@ -1,0 +1,5 @@
+{
+  "name": "@openmrs/esm-patient-registration-app",
+  "entry": "openmrs-esm-patient-registration-app.js",
+  "version": "11.1.0-residencia"
+}

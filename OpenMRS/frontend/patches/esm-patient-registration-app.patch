@@ -1,0 +1,36 @@
+diff --git a/packages/esm-patient-registration-app/src/routes.json b/packages/esm-patient-registration-app/src/routes.json
+index fce3459..067bbaf 100644
+--- a/packages/esm-patient-registration-app/src/routes.json
++++ b/packages/esm-patient-registration-app/src/routes.json
+@@ -12,6 +12,7 @@
+     },
+     {
+       "component": "editPatient",
++      "privileges": "edit-patient",
+       "routeRegex": "patient\\/([a-zA-Z0-9\\-]+)\\/edit",
+       "online": true,
+       "offline": true
+@@ -20,6 +21,7 @@
+   "extensions": [
+     {
+       "component": "addPatientLink",
++      "privileges": "add-patient",
+       "name": "add-patient-action",
+       "slot": "top-nav-actions-slot",
+       "online": true,
+@@ -35,6 +37,7 @@
+     },
+     {
+       "component": "editPatientDetailsButton",
++      "privileges": "edit-patient",
+       "name": "edit-patient-details-button",
+       "slot": "patient-actions-slot",
+       "online": true,
+@@ -42,6 +45,7 @@
+     },
+     {
+       "component": "editPatientDetailsButton",
++      "privileges": "edit-patient",
+       "name": "edit-patient-details-button",
+       "slot": "patient-search-actions-slot",
+       "online": true,
