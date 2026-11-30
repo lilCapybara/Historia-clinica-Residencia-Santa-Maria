@@ -30,6 +30,18 @@ Repo del código fuente: https://github.com/lilCapybara/openmrs-esm-protocols-fr
 
 Repo del código fuente: https://github.com/lilCapybara/openmrs-esm-stock-items-app
 
+## Actualizar el módulo de administración de usuarios
+
+El código fuente está en este mismo repo, en `frontend/custom-modules-src/esm-user-admin-app/`.
+
+    cd OpenMRS\frontend\custom-modules-src\esm-user-admin-app
+    corepack yarn install   # solo la primera vez
+    corepack yarn build
+    Get-ChildItem "..\..\custom-modules\esm-user-admin-app" -Exclude module.json | Remove-Item -Recurse -Force
+    Copy-Item dist\* "..\..\custom-modules\esm-user-admin-app" -Recurse
+
+Antes de compilar, subir la versión en package.json y después actualizarla en module.json.
+
 ## Reemplazar un módulo oficial (patient registration)
 
 Si el `name` de `module.json` coincide con un módulo que ya trae la imagen oficial,

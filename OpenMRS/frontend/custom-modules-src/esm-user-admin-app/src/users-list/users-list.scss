@@ -1,0 +1,27 @@
+@use '@carbon/layout';
+@use '@carbon/type';
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: layout.$spacing-05;
+  margin-bottom: layout.$spacing-06;
+}
+
+.title {
+  @include type.type-style('heading-04');
+}
+
+.subtitle {
+  @include type.type-style('body-01');
+  margin-top: layout.$spacing-02;
+}
+
+.clickableRow {
+  cursor: pointer;
+}
+
+.empty {
+  padding: layout.$spacing-05;
+}

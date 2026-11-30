@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.openmrs.org/routes.schema.json",
+  "backendDependencies": {
+    "webservices.rest": ">=2.2.0"
+  },
+  "pages": [
+    {
+      "component": "root",
+      "route": "user-administration",
+      "privileges": "Edit Users"
+    }
+  ],
+  "extensions": [
+    {
+      "name": "user-administration-card-link",
+      "component": "userAdminCardLink",
+      "slot": "system-admin-page-card-link-slot",
+      "privileges": "Edit Users"
+    }
+  ]
+}

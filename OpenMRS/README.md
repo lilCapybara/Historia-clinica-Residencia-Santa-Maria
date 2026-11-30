@@ -30,6 +30,7 @@ OpenMRS/
 ├── distro/configuration/         # configuración de Initializer (ver más abajo)
 ├── frontend/
 │   ├── custom-modules/           # módulos frontend propios (dist compilado + module.json)
+│   ├── custom-modules-src/       # código fuente de los módulos propios que viven en este repo
 │   ├── add-custom-modules.js     # los registra en el SPA durante el build
 │   ├── residencia-config.json    # configuración del frontend (se monta como volumen)
 │   ├── spa-assemble-config.json  # módulos oficiales que trae el SPA

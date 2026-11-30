@@ -1,0 +1,21 @@
+@use '@carbon/layout';
+@use '@carbon/type';
+
+.form {
+  max-width: 40rem;
+}
+
+.title {
+  @include type.type-style('heading-04');
+  margin: layout.$spacing-05 0 layout.$spacing-06;
+}
+
+.roles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: layout.$spacing-03 layout.$spacing-05;
+}
+
+.buttons {
+  max-width: 30rem;
+}

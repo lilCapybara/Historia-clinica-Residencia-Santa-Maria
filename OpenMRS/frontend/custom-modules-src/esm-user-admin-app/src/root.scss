@@ -1,0 +1,6 @@
+@use '@carbon/layout';
+
+.container {
+  padding: layout.$spacing-07;
+  max-width: 72rem;
+}
