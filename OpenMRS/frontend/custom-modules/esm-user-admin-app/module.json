@@ -1,0 +1,5 @@
+{
+  "name": "@residencia/esm-user-admin-app",
+  "entry": "openmrs-esm-user-admin-app.js",
+  "version": "1.0.2"
+}

@@ -1,0 +1,646 @@
+{
+  "chunks": [
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 1504,
+      "sizes": {
+        "javascript": 1504
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "117.js"
+      ],
+      "auxiliaryFiles": [
+        "117.js.map"
+      ],
+      "hash": "f1707b5c0eed6cd0",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": false,
+      "initial": false,
+      "entry": false,
+      "size": 42,
+      "sizes": {
+        "consume-shared": 42
+      },
+      "names": [],
+      "idHints": [
+        ""
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [],
+      "auxiliaryFiles": [],
+      "hash": "37768e5d27084178",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 11746,
+      "sizes": {
+        "javascript": 11746
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "197.js"
+      ],
+      "auxiliaryFiles": [
+        "197.js.map"
+      ],
+      "hash": "4746de4bfa404d41",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": false,
+      "initial": false,
+      "entry": false,
+      "size": 42,
+      "sizes": {
+        "consume-shared": 42
+      },
+      "names": [],
+      "idHints": [
+        ""
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [],
+      "auxiliaryFiles": [],
+      "hash": "fb6875aa28125b05",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 7120,
+      "sizes": {
+        "javascript": 7120
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "237.js"
+      ],
+      "auxiliaryFiles": [
+        "237.js.map"
+      ],
+      "hash": "5b47f9bed5328a1e",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "reason": "split chunk (cache group: defaultVendors)",
+      "size": 2079034,
+      "sizes": {
+        "javascript": 2079034
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "259.js"
+      ],
+      "auxiliaryFiles": [
+        "259.js.map"
+      ],
+      "hash": "973c7a0439b92362",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "reason": "split chunk (cache group: defaultVendors)",
+      "size": 31934,
+      "sizes": {
+        "javascript": 31934
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "362.js"
+      ],
+      "auxiliaryFiles": [
+        "362.js.map"
+      ],
+      "hash": "e45ef967c6a1ab1e",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 1785,
+      "sizes": {
+        "consume-shared": 42,
+        "javascript": 1743
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app"
+      ],
+      "files": [
+        "378.js"
+      ],
+      "auxiliaryFiles": [
+        "378.js.map"
+      ],
+      "hash": "470cd2fc0c625b88",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 29620,
+      "sizes": {
+        "javascript": 29620
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "379.js"
+      ],
+      "auxiliaryFiles": [
+        "379.js.map"
+      ],
+      "hash": "ab88258f73471c05",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": false,
+      "initial": false,
+      "entry": false,
+      "reason": "split chunk (cache group: default)",
+      "size": 42,
+      "sizes": {
+        "consume-shared": 42
+      },
+      "names": [],
+      "idHints": [
+        ""
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [],
+      "auxiliaryFiles": [],
+      "hash": "dcd9362379ead4f4",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 554,
+      "sizes": {
+        "javascript": 554
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "517.js"
+      ],
+      "auxiliaryFiles": [
+        "517.js.map"
+      ],
+      "hash": "c9b4f9407bfe75da",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 111577,
+      "sizes": {
+        "javascript": 111577
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "535.js"
+      ],
+      "auxiliaryFiles": [
+        "535.js.map"
+      ],
+      "hash": "def4cc252b312117",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 7160,
+      "sizes": {
+        "javascript": 7160
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "538.js"
+      ],
+      "auxiliaryFiles": [
+        "538.js.map"
+      ],
+      "hash": "6b6fa8325aa2840c",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": false,
+      "initial": false,
+      "entry": false,
+      "size": 210,
+      "sizes": {
+        "consume-shared": 210
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [],
+      "auxiliaryFiles": [],
+      "hash": "1545ae7eae8ef973",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 11746,
+      "sizes": {
+        "javascript": 11746
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "578.js"
+      ],
+      "auxiliaryFiles": [
+        "578.js.map"
+      ],
+      "hash": "ae9d6b702a0b045c",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": false,
+      "initial": false,
+      "entry": false,
+      "reason": "split chunk (cache group: default)",
+      "size": 42,
+      "sizes": {
+        "consume-shared": 42
+      },
+      "names": [],
+      "idHints": [
+        ""
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [],
+      "auxiliaryFiles": [],
+      "hash": "43f1a53a9baae3c7",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 314795,
+      "sizes": {
+        "javascript": 314795
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "749.js"
+      ],
+      "auxiliaryFiles": [
+        "749.js.map"
+      ],
+      "hash": "305e925f6f5daf4d",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": true,
+      "entry": true,
+      "size": 217511,
+      "sizes": {
+        "consume-shared": 42,
+        "javascript": 217049,
+        "runtime": 14444,
+        "share-init": 420
+      },
+      "names": [
+        "main"
+      ],
+      "idHints": [],
+      "runtime": [
+        "main"
+      ],
+      "files": [
+        "main.js"
+      ],
+      "auxiliaryFiles": [
+        "main.js.map"
+      ],
+      "hash": "7153091299039e58",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 554,
+      "sizes": {
+        "javascript": 554
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "898.js"
+      ],
+      "auxiliaryFiles": [
+        "898.js.map"
+      ],
+      "hash": "9ddaed84d157eceb",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 1632,
+      "sizes": {
+        "javascript": 1632
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "912.js"
+      ],
+      "auxiliaryFiles": [
+        "912.js.map"
+      ],
+      "hash": "61337b2528895b18",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 1085,
+      "sizes": {
+        "javascript": 1085
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "953.js"
+      ],
+      "auxiliaryFiles": [
+        "953.js.map"
+      ],
+      "hash": "7b4e89e6eb1f52af",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": true,
+      "entry": true,
+      "size": 215810,
+      "sizes": {
+        "expose": 42,
+        "javascript": 215348,
+        "runtime": 14947,
+        "share-init": 420
+      },
+      "names": [
+        "@residencia/esm-user-admin-app"
+      ],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app"
+      ],
+      "files": [
+        "openmrs-esm-user-admin-app.js"
+      ],
+      "auxiliaryFiles": [
+        "openmrs-esm-user-admin-app.js.map"
+      ],
+      "hash": "8222b3721145fff4",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "reason": "split chunk (cache group: defaultVendors)",
+      "size": 3766384,
+      "sizes": {
+        "javascript": 3766384
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "965.js"
+      ],
+      "auxiliaryFiles": [
+        "965.js.map"
+      ],
+      "hash": "fac748534999df3e",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "reason": "split chunk (cache group: defaultVendors)",
+      "size": 35575,
+      "sizes": {
+        "javascript": 35575
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "977.js"
+      ],
+      "auxiliaryFiles": [
+        "977.js.map"
+      ],
+      "hash": "db6e1809974f30ab",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 137481,
+      "sizes": {
+        "javascript": 137481
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "98.js"
+      ],
+      "auxiliaryFiles": [
+        "98.js.map"
+      ],
+      "hash": "2421f94e061b486e",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 163792,
+      "sizes": {
+        "javascript": 163792
+      },
+      "names": [],
+      "idHints": [
+        "vendors"
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "997.js"
+      ],
+      "auxiliaryFiles": [
+        "997.js.map"
+      ],
+      "hash": "44895df342999959",
+      "childrenByOrder": {}
+    }
+  ]
+}

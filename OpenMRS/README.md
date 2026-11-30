@@ -8,6 +8,8 @@ Parte del [distro de referencia de OpenMRS 3](https://github.com/openmrs/openmrs
 
 - **Módulo de protocolos** (frontend `esm-protocolos-app` + módulo backend `.omod`): consulta y gestión de protocolos institucionales.
 - **Módulo de control de glucemia** (frontend `@openmrs/esm-glycemia-control-app`): registro de HGT y sugerencia de corrección con insulina. Código y documentación: [openmrs-esm-glycemia-control-app](https://github.com/lilCapybara/openmrs-esm-glycemia-control-app).
+- **Administración de usuarios** (frontend `@residencia/esm-user-admin-app`): alta de usuarios con asignación de roles y cuenta de proveedor, desde *System Administration → Gestionar usuarios*.
+- **Patient registration con privilegios propios**: el módulo oficial (`v11.1.0`) con los privilegios `add-patient` / `edit-patient`; el cambio está en `frontend/patches/` y reemplaza al oficial vía `custom-modules`.
 - **Metadatos propios** cargados con Initializer: conceptos, tipos de encuentro, ubicaciones de ambas sedes, roles y formularios.
 - **Imágenes propias** de frontend y backend, que parten de las oficiales (`3.7.x`) y les agregan lo anterior.
 - **Base de datos externa** (MySQL en un servidor propio) en lugar del contenedor `db` del distro.

@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunk_residencia_esm_user_admin_app=globalThis.webpackChunk_residencia_esm_user_admin_app||[]).push([["898"],{4225(e,a,i){i.r(a),i.d(a,{default:()=>t,immutable:()=>s});var r=i(2272),l=i(4993);let s=e=>(a,i,r)=>(r.revalidateOnFocus=!1,r.revalidateIfStale=!1,r.revalidateOnReconnect=!1,r.refreshInterval=0,e(a,i,r)),t=(0,l.withMiddleware)(r.u,s)}}]);
