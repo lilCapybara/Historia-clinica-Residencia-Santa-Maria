@@ -21,6 +21,15 @@ navegadores siguen usando el JS viejo.
 
 Repo del código fuente: https://github.com/lilCapybara/openmrs-esm-protocols-frontend-app
 
+## Actualizar el módulo de inventario (stock)
+
+    cd C:\Users\sebas\IdeaProjects\openmrs-esm-stock-items-app
+    yarn build
+    Get-ChildItem "..\PPS Residencia Santa Maria\OpenMRS\frontend\custom-modules\esm-stock-items-app" -Exclude module.json | Remove-Item -Recurse -Force
+    Copy-Item dist\* "..\PPS Residencia Santa Maria\OpenMRS\frontend\custom-modules\esm-stock-items-app" -Recurse
+
+Repo del código fuente: https://github.com/lilCapybara/openmrs-esm-stock-items-app
+
 ## Reemplazar un módulo oficial (patient registration)
 
 Si el `name` de `module.json` coincide con un módulo que ya trae la imagen oficial,
