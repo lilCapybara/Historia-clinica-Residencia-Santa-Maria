@@ -101,7 +101,9 @@ Hay dos sedes, Hogar San Jose y Residencia Santa Maria, cada una con sus ubicaci
 Definidos en `distro/configuration/roles/roles.csv`:
 
 - `Protocolos: Consulta` y `Protocolos: Gestion`.
-- `Enfermeria`: **hoy es una copia fiel del rol creado a mano, con 334 privilegios, e incluye permisos administrativos** (alta de usuarios, cambio de contraseñas, gestión de roles, borrado de encuentros). Ver pendientes.
+- `Enfermeria`: 51 privilegios orientados a la atención (ver y registrar encuentros y observaciones, y consultar pacientes, alergias, condiciones, diagnósticos, visitas y formularios). No incluye permisos administrativos (alta de usuarios, gestión de roles, etc.).
+
+En la columna `Privileges` (y en `Inherited roles`), los valores van separados por `;`. Con `,` Initializer lee toda la lista como un único nombre y no carga el rol.
 
 ## Frontend y módulos propios
 
@@ -143,5 +145,5 @@ Comprobar que el contenedor se recreó (`--force-recreate`), verificar que figur
 
 ## Pendientes
 
-- Reducir los privilegios del rol `Enfermeria` a los que realmente necesita (hoy puede administrar usuarios y roles).
+- Definir en Initializer los privilegios `add-patient` y `edit-patient` que usa el patient registration propio, y asignarlos a los roles que correspondan. Hoy no están en `distro/configuration`: en una instalación desde cero nadie vería los botones de agregar o editar paciente.
 - Probar una instalación desde cero (base y volumen vacíos) contra una base de descarte, para confirmar que todos los metadatos se crean solos.
