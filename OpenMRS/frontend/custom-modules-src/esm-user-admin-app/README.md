@@ -35,6 +35,8 @@ guardar el mismo nombre. *Desactivar* retira el formulario y el tipo de encuentr
 se conserva.
 
 Hace falta un usuario con todos los permisos de metadatos (en la práctica, el administrador).
+Guardar tarda unos 30 segundos. Para registrar en la historia clínica, el usuario necesita
+además una cuenta de proveedor (la ofrece el alta de usuarios).
 
 Los tipos que vienen en `distro/configuration` (Evolución de enfermería, Taller de música) también
 aparecen en el listado, porque siguen la misma convención `Registrar: ...`.
