@@ -5,9 +5,33 @@
       "rendered": true,
       "initial": false,
       "entry": false,
-      "size": 1504,
+      "size": 216693,
       "sizes": {
-        "javascript": 1504
+        "javascript": 216693
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [
+        "103.js"
+      ],
+      "auxiliaryFiles": [
+        "103.js.map"
+      ],
+      "hash": "88e7cb775b6b923c",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": true,
+      "initial": false,
+      "entry": false,
+      "size": 2990,
+      "sizes": {
+        "javascript": 2990
       },
       "names": [],
       "idHints": [],
@@ -21,29 +45,7 @@
       "auxiliaryFiles": [
         "117.js.map"
       ],
-      "hash": "f1707b5c0eed6cd0",
-      "childrenByOrder": {}
-    },
-    {
-      "type": "chunk",
-      "rendered": false,
-      "initial": false,
-      "entry": false,
-      "size": 42,
-      "sizes": {
-        "consume-shared": 42
-      },
-      "names": [],
-      "idHints": [
-        ""
-      ],
-      "runtime": [
-        "@residencia/esm-user-admin-app",
-        "main"
-      ],
-      "files": [],
-      "auxiliaryFiles": [],
-      "hash": "37768e5d27084178",
+      "hash": "0bb96518350741a0",
       "childrenByOrder": {}
     },
     {
@@ -67,29 +69,7 @@
       "auxiliaryFiles": [
         "197.js.map"
       ],
-      "hash": "4746de4bfa404d41",
-      "childrenByOrder": {}
-    },
-    {
-      "type": "chunk",
-      "rendered": false,
-      "initial": false,
-      "entry": false,
-      "size": 42,
-      "sizes": {
-        "consume-shared": 42
-      },
-      "names": [],
-      "idHints": [
-        ""
-      ],
-      "runtime": [
-        "@residencia/esm-user-admin-app",
-        "main"
-      ],
-      "files": [],
-      "auxiliaryFiles": [],
-      "hash": "fb6875aa28125b05",
+      "hash": "d72079872579867e",
       "childrenByOrder": {}
     },
     {
@@ -113,7 +93,7 @@
       "auxiliaryFiles": [
         "237.js.map"
       ],
-      "hash": "5b47f9bed5328a1e",
+      "hash": "aad808facd8ffb31",
       "childrenByOrder": {}
     },
     {
@@ -122,9 +102,9 @@
       "initial": false,
       "entry": false,
       "reason": "split chunk (cache group: defaultVendors)",
-      "size": 2079034,
+      "size": 2094242,
       "sizes": {
-        "javascript": 2079034
+        "javascript": 2094242
       },
       "names": [],
       "idHints": [
@@ -135,12 +115,12 @@
         "main"
       ],
       "files": [
-        "259.js"
+        "329.js"
       ],
       "auxiliaryFiles": [
-        "259.js.map"
+        "329.js.map"
       ],
-      "hash": "973c7a0439b92362",
+      "hash": "93087d54f9bbc938",
       "childrenByOrder": {}
     },
     {
@@ -167,7 +147,7 @@
       "auxiliaryFiles": [
         "362.js.map"
       ],
-      "hash": "e45ef967c6a1ab1e",
+      "hash": "4d291eaa95e87933",
       "childrenByOrder": {}
     },
     {
@@ -175,10 +155,10 @@
       "rendered": true,
       "initial": false,
       "entry": false,
-      "size": 1785,
+      "size": 2335,
       "sizes": {
         "consume-shared": 42,
-        "javascript": 1743
+        "javascript": 2293
       },
       "names": [],
       "idHints": [],
@@ -191,7 +171,7 @@
       "auxiliaryFiles": [
         "378.js.map"
       ],
-      "hash": "470cd2fc0c625b88",
+      "hash": "ad27b1ba7081d595",
       "childrenByOrder": {}
     },
     {
@@ -217,30 +197,7 @@
       "auxiliaryFiles": [
         "379.js.map"
       ],
-      "hash": "ab88258f73471c05",
-      "childrenByOrder": {}
-    },
-    {
-      "type": "chunk",
-      "rendered": false,
-      "initial": false,
-      "entry": false,
-      "reason": "split chunk (cache group: default)",
-      "size": 42,
-      "sizes": {
-        "consume-shared": 42
-      },
-      "names": [],
-      "idHints": [
-        ""
-      ],
-      "runtime": [
-        "@residencia/esm-user-admin-app",
-        "main"
-      ],
-      "files": [],
-      "auxiliaryFiles": [],
-      "hash": "dcd9362379ead4f4",
+      "hash": "3aed004cf443c8a4",
       "childrenByOrder": {}
     },
     {
@@ -264,31 +221,7 @@
       "auxiliaryFiles": [
         "517.js.map"
       ],
-      "hash": "c9b4f9407bfe75da",
-      "childrenByOrder": {}
-    },
-    {
-      "type": "chunk",
-      "rendered": true,
-      "initial": false,
-      "entry": false,
-      "size": 111577,
-      "sizes": {
-        "javascript": 111577
-      },
-      "names": [],
-      "idHints": [],
-      "runtime": [
-        "@residencia/esm-user-admin-app",
-        "main"
-      ],
-      "files": [
-        "535.js"
-      ],
-      "auxiliaryFiles": [
-        "535.js.map"
-      ],
-      "hash": "def4cc252b312117",
+      "hash": "a29bdd2d52aec80b",
       "childrenByOrder": {}
     },
     {
@@ -312,27 +245,7 @@
       "auxiliaryFiles": [
         "538.js.map"
       ],
-      "hash": "6b6fa8325aa2840c",
-      "childrenByOrder": {}
-    },
-    {
-      "type": "chunk",
-      "rendered": false,
-      "initial": false,
-      "entry": false,
-      "size": 210,
-      "sizes": {
-        "consume-shared": 210
-      },
-      "names": [],
-      "idHints": [],
-      "runtime": [
-        "@residencia/esm-user-admin-app",
-        "main"
-      ],
-      "files": [],
-      "auxiliaryFiles": [],
-      "hash": "1545ae7eae8ef973",
+      "hash": "38abcbc969372ceb",
       "childrenByOrder": {}
     },
     {
@@ -356,7 +269,27 @@
       "auxiliaryFiles": [
         "578.js.map"
       ],
-      "hash": "ae9d6b702a0b045c",
+      "hash": "68280fba975fc7e2",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": false,
+      "initial": false,
+      "entry": false,
+      "size": 210,
+      "sizes": {
+        "consume-shared": 210
+      },
+      "names": [],
+      "idHints": [],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [],
+      "auxiliaryFiles": [],
+      "hash": "7c18da63a2165b90",
       "childrenByOrder": {}
     },
     {
@@ -379,7 +312,7 @@
       ],
       "files": [],
       "auxiliaryFiles": [],
-      "hash": "43f1a53a9baae3c7",
+      "hash": "ae162639c902119f",
       "childrenByOrder": {}
     },
     {
@@ -405,7 +338,74 @@
       "auxiliaryFiles": [
         "749.js.map"
       ],
-      "hash": "305e925f6f5daf4d",
+      "hash": "7e10a17d169ebf3f",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": false,
+      "initial": false,
+      "entry": false,
+      "size": 42,
+      "sizes": {
+        "consume-shared": 42
+      },
+      "names": [],
+      "idHints": [
+        ""
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [],
+      "auxiliaryFiles": [],
+      "hash": "7b5e23bbbd83677c",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": false,
+      "initial": false,
+      "entry": false,
+      "size": 42,
+      "sizes": {
+        "consume-shared": 42
+      },
+      "names": [],
+      "idHints": [
+        ""
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [],
+      "auxiliaryFiles": [],
+      "hash": "6ac3deafdd285dbc",
+      "childrenByOrder": {}
+    },
+    {
+      "type": "chunk",
+      "rendered": false,
+      "initial": false,
+      "entry": false,
+      "reason": "split chunk (cache group: default)",
+      "size": 42,
+      "sizes": {
+        "consume-shared": 42
+      },
+      "names": [],
+      "idHints": [
+        ""
+      ],
+      "runtime": [
+        "@residencia/esm-user-admin-app",
+        "main"
+      ],
+      "files": [],
+      "auxiliaryFiles": [],
+      "hash": "d4c7a85d4e687d77",
       "childrenByOrder": {}
     },
     {
@@ -413,11 +413,11 @@
       "rendered": true,
       "initial": true,
       "entry": true,
-      "size": 217511,
+      "size": 218174,
       "sizes": {
         "consume-shared": 42,
-        "javascript": 217049,
-        "runtime": 14444,
+        "javascript": 217712,
+        "runtime": 14440,
         "share-init": 420
       },
       "names": [
@@ -433,7 +433,7 @@
       "auxiliaryFiles": [
         "main.js.map"
       ],
-      "hash": "7153091299039e58",
+      "hash": "759ad19eeb8ddae4",
       "childrenByOrder": {}
     },
     {
@@ -457,7 +457,7 @@
       "auxiliaryFiles": [
         "898.js.map"
       ],
-      "hash": "9ddaed84d157eceb",
+      "hash": "2e95ab098a78d22b",
       "childrenByOrder": {}
     },
     {
@@ -465,9 +465,9 @@
       "rendered": true,
       "initial": false,
       "entry": false,
-      "size": 1632,
+      "size": 3265,
       "sizes": {
-        "javascript": 1632
+        "javascript": 3265
       },
       "names": [],
       "idHints": [],
@@ -481,7 +481,7 @@
       "auxiliaryFiles": [
         "912.js.map"
       ],
-      "hash": "61337b2528895b18",
+      "hash": "d5c2c79ebdd21565",
       "childrenByOrder": {}
     },
     {
@@ -505,7 +505,7 @@
       "auxiliaryFiles": [
         "953.js.map"
       ],
-      "hash": "7b4e89e6eb1f52af",
+      "hash": "ca4f34fdb44ec330",
       "childrenByOrder": {}
     },
     {
@@ -513,11 +513,11 @@
       "rendered": true,
       "initial": true,
       "entry": true,
-      "size": 215810,
+      "size": 215923,
       "sizes": {
         "expose": 42,
-        "javascript": 215348,
-        "runtime": 14947,
+        "javascript": 215461,
+        "runtime": 14943,
         "share-init": 420
       },
       "names": [
@@ -533,7 +533,7 @@
       "auxiliaryFiles": [
         "openmrs-esm-user-admin-app.js.map"
       ],
-      "hash": "8222b3721145fff4",
+      "hash": "f48fa986b107005b",
       "childrenByOrder": {}
     },
     {
@@ -560,7 +560,7 @@
       "auxiliaryFiles": [
         "965.js.map"
       ],
-      "hash": "fac748534999df3e",
+      "hash": "c5dc87c79b01e188",
       "childrenByOrder": {}
     },
     {
@@ -587,7 +587,7 @@
       "auxiliaryFiles": [
         "977.js.map"
       ],
-      "hash": "db6e1809974f30ab",
+      "hash": "b344e466cf1d7b4a",
       "childrenByOrder": {}
     },
     {
@@ -613,7 +613,7 @@
       "auxiliaryFiles": [
         "98.js.map"
       ],
-      "hash": "2421f94e061b486e",
+      "hash": "27edd41ade3bdf6b",
       "childrenByOrder": {}
     },
     {
@@ -639,7 +639,7 @@
       "auxiliaryFiles": [
         "997.js.map"
       ],
-      "hash": "44895df342999959",
+      "hash": "32666f1f3452147e",
       "childrenByOrder": {}
     }
   ]

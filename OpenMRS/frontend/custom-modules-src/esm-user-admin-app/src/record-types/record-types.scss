@@ -1,0 +1,13 @@
+@use '@carbon/layout';
+@use '@carbon/type';
+
+.fieldRow {
+  display: grid;
+  grid-template-columns: minmax(12rem, 2fr) minmax(9rem, 1fr) auto auto;
+  gap: layout.$spacing-04;
+  align-items: end;
+}
+
+.helper {
+  @include type.type-style('body-01');
+}

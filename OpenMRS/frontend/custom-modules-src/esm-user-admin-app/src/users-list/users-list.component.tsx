@@ -14,7 +14,7 @@ import {
   TableRow,
   Tag,
 } from '@carbon/react';
-import { Add } from '@carbon/react/icons';
+import { Add, Catalog } from '@carbon/react/icons';
 import { ErrorState } from '@openmrs/esm-framework';
 import { useUsers } from '../users.resource';
 import styles from './users-list.scss';
@@ -51,9 +51,14 @@ const UsersList: React.FC = () => {
             {t('userAdministrationDescription', 'Create accounts for professionals and assign their roles')}
           </p>
         </div>
-        <Button kind="primary" renderIcon={Add} onClick={() => navigate('/new')}>
-          {t('newUser', 'New user')}
-        </Button>
+        <div className={styles.actions}>
+          <Button kind="tertiary" renderIcon={Catalog} onClick={() => navigate('/record-types')}>
+            {t('recordTypes', 'Record types')}
+          </Button>
+          <Button kind="primary" renderIcon={Add} onClick={() => navigate('/new')}>
+            {t('newUser', 'New user')}
+          </Button>
+        </div>
       </div>
 
       <Search

@@ -1,0 +1,57 @@
+{
+  "name": "Taller de música",
+  "uuid": "67824504-f749-4d86-b916-e62846c924ee",
+  "encounterType": "ede83a11-806f-4aad-ac92-b9bed108e79f",
+  "encounter": "Taller de música",
+  "processor": "EncounterFormProcessor",
+  "version": "1.0",
+  "published": true,
+  "retired": false,
+  "description": "Registro del taller de música",
+  "referencedForms": [],
+  "pages": [
+    {
+      "label": "Taller",
+      "sections": [
+        {
+          "label": "Taller de música",
+          "isExpanded": "true",
+          "questions": [
+            {
+              "label": "Título",
+              "type": "obs",
+              "id": "titulo",
+              "required": true,
+              "questionOptions": {
+                "rendering": "text",
+                "concept": "8f194a96-b54b-4d39-8ebf-4ddc6abb8fc0"
+              }
+            },
+            {
+              "label": "Actividad realizada",
+              "type": "obs",
+              "id": "actividadRealizada",
+              "required": true,
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "9b6f1ffe-32d3-4a1f-9592-8728c327592d",
+                "rows": 4
+              }
+            },
+            {
+              "label": "Observaciones del residente",
+              "type": "obs",
+              "id": "observaciones",
+              "required": false,
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "90a88896-1e97-476d-94c4-056e3862554a",
+                "rows": 4
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

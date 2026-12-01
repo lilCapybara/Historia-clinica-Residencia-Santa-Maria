@@ -1,0 +1,17 @@
+Uuid,Data class,Data type,Fully specified name:en,Fully specified name:es,Short name:en,Short name:es,Description:es,Units,Absolute low,Critical low,Normal low,Normal high,Critical high,Absolute high,Allow decimals,Display precision,Members
+5088AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,Finding,Numeric,Temperature (C),Temperatura (C),Temp,Temp,Temperatura corporal en grados Celsius,DEG C,25,35,36,37.5,39,43,true,1,
+5085AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,Finding,Numeric,Systolic blood pressure,Presión arterial sistólica,SBP,PAS,Presión arterial sistólica,mmHg,0,80,90,140,180,250,false,,
+5086AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,Finding,Numeric,Diastolic blood pressure,Presión arterial diastólica,DBP,PAD,Presión arterial diastólica,mmHg,0,40,60,90,120,150,false,,
+5087AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,Finding,Numeric,Pulse,Pulso,Pulse,Pulso,Frecuencia cardíaca,beats/min,0,40,60,100,140,230,false,,
+5242AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,Finding,Numeric,Respiratory rate,Frecuencia respiratoria,RR,FR,Frecuencia respiratoria,breaths/min,0,8,12,20,30,99,false,,
+5092AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,Finding,Numeric,Arterial blood oxygen saturation (pulse oximeter),Saturación de oxígeno (oxímetro),SpO2,SpO2,Saturación de oxígeno medida con oxímetro de pulso,%,0,85,95,100,,100,false,,
+5089AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,Finding,Numeric,Weight (kg),Peso (kg),Weight,Peso,Peso en kilogramos,kg,0,,,,,250,true,1,
+5090AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,Finding,Numeric,Height (cm),Talla (cm),Height,Talla,Talla en centímetros,cm,10,,,,,228,true,1,
+1343AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,Finding,Numeric,Mid-upper arm circumference,Perímetro braquial,MUAC,PB,Perímetro del brazo en centímetros,cm,0,,,,,100,true,1,
+1342AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,Finding,Numeric,Body mass index,Índice de masa corporal,BMI,IMC,Índice de masa corporal,kg/m2,0,,18.5,25,,999,true,1,
+165095AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,Misc,Text,Vital signs note,Nota de signos vitales,,,Comentario libre sobre los signos vitales,,,,,,,,,,
+4930aff7-2002-4a3c-ac47-2ecef814ba98,Misc,Text,Evolution note,Nota de evolución,,,Texto libre de la evolución diaria del residente,,,,,,,,,,
+8f194a96-b54b-4d39-8ebf-4ddc6abb8fc0,Misc,Text,Activity title,Título de la actividad,,,Título de la actividad o taller,,,,,,,,,,
+9b6f1ffe-32d3-4a1f-9592-8728c327592d,Misc,Text,Activity performed,Actividad realizada,,,Descripción de la actividad realizada en el taller,,,,,,,,,,
+90a88896-1e97-476d-94c4-056e3862554a,Misc,Text,Resident observations,Observaciones del residente,,,Observaciones sobre el residente durante la actividad,,,,,,,,,,
+1114AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,ConvSet,N/A,Vital signs,Signos vitales,Vitals,Signos vitales,Conjunto de signos vitales,,,,,,,,,,5088AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;5085AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;5086AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;5087AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;5242AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;5092AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;5089AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;5090AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1343AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1342AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA

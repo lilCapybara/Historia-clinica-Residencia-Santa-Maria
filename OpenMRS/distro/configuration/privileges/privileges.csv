@@ -1,0 +1,5 @@
+Uuid,Privilege name,Description
+0c154508-c46b-4bbe-b848-3421a66160c3,add-patient,Muestra el botón para registrar pacientes nuevos (patient registration propio)
+251def4a-7e8a-4a6e-af53-d2fa95a81291,edit-patient,Permite editar los datos de un paciente (patient registration propio)
+b8fc42d4-bb99-4e30-8e02-b015291b111c,Registrar: Enfermeria,Habilita el formulario de evolución de enfermería
+c47d3342-8e2d-44d0-a058-b9809b2ad081,Registrar: Taller de musica,Habilita el formulario del taller de música

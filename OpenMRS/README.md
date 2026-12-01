@@ -72,7 +72,32 @@ docker compose build backend
 docker compose up -d backend
 ```
 
-Dominios en uso: `ampathforms`, `concepts`, `encountertypes`, `globalproperties`, `locations`, `roles`.
+Dominios en uso: `ampathforms`, `concepts`, `encountertypes`, `globalproperties`, `locations`, `privileges`, `roles`.
+
+### Signos vitales y conceptos clínicos
+
+La base no tiene el diccionario CIEL completo, y la app de signos vitales de O3 usa conceptos CIEL. Sin ellos, guardar signos vitales falla con `Obs.getConcept() is null`. `concepts/residencia/clinical-concepts.csv` define esos conceptos **con los UUID de CIEL**: temperatura, presión sistólica y diastólica, pulso, frecuencia respiratoria, SpO2, peso, talla, perímetro braquial, IMC, la nota de signos vitales y el conjunto "Signos vitales".
+
+En el mismo archivo están los conceptos de texto de los formularios propios: nota de evolución, título, actividad realizada y observaciones.
+
+### Registros por profesional (formularios)
+
+Cada profesional ve en la historia clínica solo los formularios que le corresponden. O3 muestra un formulario a quien tiene el **privilegio de edición** de su tipo de encuentro. La cadena es:
+
+```
+formulario → tipo de encuentro → privilegio "Registrar: <nombre>" → rol → usuario
+```
+
+Formularios incluidos en `ampathforms/`:
+
+| Formulario | Campos | Privilegio | Rol que lo tiene |
+|---|---|---|---|
+| Evolución de enfermería | Nota de evolución (texto libre, ej. "Hoy sin particularidades") | `Registrar: Enfermeria` | Enfermeria |
+| Taller de música | Título, Actividad realizada, Observaciones del residente | `Registrar: Taller de musica` | Taller de musica |
+
+Los signos vitales se cargan con el botón propio de O3 (*Signos vitales*); no dependen de estos privilegios.
+
+Para crear otros tipos de registro sin tocar archivos, el administrador usa *System Administration → Gestionar usuarios → Tipos de registro*. Ver `frontend/custom-modules-src/esm-user-admin-app/README.md`.
 
 ### Registros de los que dependen otros módulos
 
@@ -86,6 +111,7 @@ No cambiar estos UUID sin actualizar `frontend/residencia-config.json`:
 | Ubicación | Residencia Santa Maria | `93918ee3-4cb9-49b3-8897-c480b1d895e3` |
 | Ubicación | Hogar San Jose | `875bdd70-9e33-4fb7-87d0-840c53c925e6` |
 | Rol | Enfermeria | `2131cdbb-0fae-4a3f-8eb2-1e58c65d0610` |
+| Rol | Profesional: acceso basico | `06df889d-02a4-4c8e-af12-10deedaebe6b` (lo heredan los roles creados desde *Tipos de registro*) |
 | Rol | Protocolos: Consulta | `dddd3112-fc0c-496a-a4cc-563cd312396b` |
 | Rol | Protocolos: Gestion | `1db127bf-ae44-4e71-8720-93b83af0cf00` |
 
@@ -102,7 +128,11 @@ Hay dos sedes, Hogar San Jose y Residencia Santa Maria, cada una con sus ubicaci
 Definidos en `distro/configuration/roles/roles.csv`:
 
 - `Protocolos: Consulta` y `Protocolos: Gestion`.
-- `Enfermeria`: 51 privilegios orientados a la atención (ver y registrar encuentros y observaciones, y consultar pacientes, alergias, condiciones, diagnósticos, visitas y formularios). No incluye permisos administrativos (alta de usuarios, gestión de roles, etc.).
+- `Profesional: acceso basico`: base común de todos los profesionales. Permite ver la historia clínica, iniciar visitas y registrar encuentros y observaciones (incluye signos vitales). No habilita ningún formulario propio ni permisos administrativos (alta de usuarios, gestión de roles, etc.). No se asigna sola: la heredan los roles de abajo.
+- `Enfermeria`: hereda el acceso básico y suma `Registrar: Enfermeria` (evolución de enfermería).
+- `Taller de musica`: hereda el acceso básico y suma `Registrar: Taller de musica`.
+
+Los privilegios propios (`Registrar: ...`, `add-patient`, `edit-patient`) se definen en `privileges/privileges.csv`. `add-patient` y `edit-patient` todavía no están asignados a ningún rol; hoy solo los usa el administrador.
 
 En la columna `Privileges` (y en `Inherited roles`), los valores van separados por `;`. Con `,` Initializer lee toda la lista como un único nombre y no carga el rol.
 
@@ -146,5 +176,6 @@ Comprobar que el contenedor se recreó (`--force-recreate`), verificar que figur
 
 ## Pendientes
 
-- Definir en Initializer los privilegios `add-patient` y `edit-patient` que usa el patient registration propio, y asignarlos a los roles que correspondan. Hoy no están en `distro/configuration`: en una instalación desde cero nadie vería los botones de agregar o editar paciente.
+- Asignar `add-patient` y `edit-patient` (ya definidos en `privileges/privileges.csv`) a los roles que correspondan.
+- El formulario `Registro de incidencias` no está en la base aunque Initializer lo marca como procesado. Además usa el concepto CIEL `161626AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA`, que no existe acá, y sus campos de texto son de tipo `control`, que no se guardan.
 - Probar una instalación desde cero (base y volumen vacíos) contra una base de descarte, para confirmar que todos los metadatos se crean solos.

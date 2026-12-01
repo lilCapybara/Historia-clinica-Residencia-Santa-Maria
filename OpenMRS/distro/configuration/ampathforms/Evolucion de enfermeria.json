@@ -1,0 +1,36 @@
+{
+  "name": "Evolución de enfermería",
+  "uuid": "614df010-c81f-41cf-bc9a-fe600f064842",
+  "encounterType": "4774a1fb-238f-4379-8bdc-d4e9b39bb344",
+  "encounter": "Evolución de enfermería",
+  "processor": "EncounterFormProcessor",
+  "version": "1.0",
+  "published": true,
+  "retired": false,
+  "description": "Nota de evolución en texto libre (por ejemplo: \"Hoy sin particularidades\")",
+  "referencedForms": [],
+  "pages": [
+    {
+      "label": "Evolución",
+      "sections": [
+        {
+          "label": "Evolución",
+          "isExpanded": "true",
+          "questions": [
+            {
+              "label": "Nota de evolución",
+              "type": "obs",
+              "id": "notaEvolucion",
+              "required": true,
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "4930aff7-2002-4a3c-ac47-2ecef814ba98",
+                "rows": 5
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

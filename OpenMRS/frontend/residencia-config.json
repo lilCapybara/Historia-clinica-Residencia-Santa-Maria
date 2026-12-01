@@ -10,6 +10,25 @@
       }
     }
   },
+  "@openmrs/esm-patient-chart-app": {
+    "extensionSlots": {
+      "extra-visit-attribute-slot": {
+        "remove": [
+          "billing-checkin-form"
+        ]
+      },
+      "visit-summary-panels": {
+        "remove": [
+          "visit-bills-panel"
+        ]
+      },
+      "patient-chart-dashboard-slot": {
+        "remove": [
+          "billing-summary-dashboard-link"
+        ]
+      }
+    }
+  },
   "@openmrs/esm-glycemia-control-app": {
     "glycemiaConceptUuid": "4e396ca3-e951-4c6c-92e9-683ba642169e",
     "encounterTypeUuid": "50ce5a90-e738-47c3-bd5b-68464615ce62",
